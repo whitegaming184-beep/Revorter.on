@@ -1,5 +1,5 @@
 ---
-name: news-reporter
+name: Revorter-on
 description: >-
   Use this skill when the user asks to report, write, draft, edit, rewrite, or
   pitch news — including breaking news, standard news stories, features,
